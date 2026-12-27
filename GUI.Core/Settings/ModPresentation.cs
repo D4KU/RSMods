@@ -44,6 +44,7 @@ public static class ModPresentation
         new("LoftMod", "Highway & Scenery", 2, ModPage.Mods, 0),
         new("GreenScreenWallMod", "Highway & Scenery", 2, ModPage.Mods, 0),
         new("FretlessMod", "Highway & Scenery", 2, ModPage.Mods, 0),
+        new("NoteNamesMod", "Highway & Scenery", 2, ModPage.Mods, 0),
         new("SongAccuracyMod", "On-Screen Info", 3, ModPage.Mods, 0),
         new("ShowSongTimerMod", "On-Screen Info", 3, ModPage.Mods, 0),
         new("ShowCurrentNoteMod", "On-Screen Info", 3, ModPage.Mods, 0),
@@ -109,7 +110,7 @@ public static class ModPresentation
     /// <summary>Entries that work without their key; any other switched-on entry whose keys are all empty needs one.</summary>
     public static readonly IReadOnlySet<string> KeyOptionalEntries = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
     {
-        "ExtendedRangeEnabled", "AutoTuneForSong", "AutoTuneForSongP2", "MetronomeEnabled",
+        "ExtendedRangeEnabled", "AutoTuneForSong", "AutoTuneForSongP2", "MetronomeEnabled", "ShowNoteNames",
     };
 
     /// <summary>Settings the DLL writes for support; never edited on the v2 pages.</summary>
@@ -134,6 +135,7 @@ public static class ModPresentation
         ["SongAccuracyMod"] = "Show Current Accuracy",
         ["ShowSongTimerMod"] = "Show Song Timer",
         ["ShowCurrentNoteMod"] = "Show Current Note",
+        ["NoteNamesMod"] = "Show Note Names",
         ["ScreenShotScoresMod"] = "Screenshot Scores",
         ["RiffRepeaterMod"] = "Riff Repeater",
         ["SettingsMenuMod"] = "In-Game Settings Window",
@@ -178,6 +180,7 @@ public static class ModPresentation
         ["SongAccuracyMod"] = "Shows your note-hit accuracy while you play.",
         ["ShowSongTimerMod"] = "Shows your current position in a song.",
         ["ShowCurrentNoteMod"] = "Shows the note you are playing on screen.",
+        ["NoteNamesMod"] = "Shows note names (C, F#, ...) instead of the fret numbers under notes. Not applied in multiplayer.",
         ["ScreenShotScoresMod"] = "Captures a Steam screenshot when the results screen appears.",
         ["RiffRepeaterMod"] = "Changes Riff Repeater speed, rewind, and loop settings.",
         ["SettingsMenuMod"] = "Opens mod settings in Rocksmith with a key.",

@@ -383,6 +383,9 @@
     <ClCompile Include="Mods\ScoreAttackReturnMod.cpp">
       <Filter>Mods</Filter>
     </ClCompile>
+    <ClCompile Include="Mods\NoteNamesMod.cpp">
+      <Filter>Mods</Filter>
+    </ClCompile>
     <ClCompile Include="MemUtil.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -627,6 +630,9 @@
       <Filter>Main Headers</Filter>
     </ClInclude>
     <ClInclude Include="GameJson.hpp">
+      <Filter>Main Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="NoteNamePolicy.hpp">
       <Filter>Main Headers</Filter>
     </ClInclude>
     <ClInclude Include="TuningLabelPolicy.hpp">
@@ -1175,6 +1181,9 @@
       <Filter>Mods\Headers</Filter>
     </ClInclude>
     <ClInclude Include="Mods\OfficialSongs.hpp">
+      <Filter>Mods\Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Mods\NoteNamesMod.hpp">
       <Filter>Mods\Headers</Filter>
     </ClInclude>
     <ClInclude Include="Mods\SongDatesOfficial.inc">

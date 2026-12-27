@@ -140,6 +140,9 @@ Every mod is switched on and off in the configurator (`RSMods.exe`, in the `RSMo
   6. Lyrics
   7. Fingerprints
 
+* **Show Note Names**
+  * Shows the name of the note (C, F#, ...) instead of the yellow fret number under it on the highway, using the song's tuning. Press **F8** in a song to switch between names and numbers. Multiplayer keeps the numbers, since both players can have different tunings.
+
 * **Ultrawide**
   * Rocksmith uses the full width of 21:9 and 32:9 displays instead of assuming 16:9. There's no switch: it simply applies when your window is wider than 16:9.
 
@@ -303,6 +306,7 @@ All keybinds use [Virtual-Key names](https://docs.microsoft.com/en-us/windows/wi
 | `RewindKey` | `Z` | Rewind by `RewindBy` ms. Requires `AllowRewind = on`. |
 | `MetronomeToggleKey` | `M` | Toggle the metronome clicks. Requires `MetronomeEnabled = on`. |
 | `ToggleSettingsMenuKey` | `VK_F9` | Open / close the in-game settings window. Requires `SettingsMenuEnabled = on`. |
+| `ShowNoteNamesKey` | `VK_F8` | Switch between note names and fret numbers. Also works with `ShowNoteNames = off`. |
 | `ReloadSettingsKey` | _(empty)_ | Ctrl + this key reloads `RSMods.ini` in game. |
 | `ManualMidiAutoTuneKey` | _(empty)_ | Tune the MIDI pedal now, in the tuner. Requires `AutoTuneForSongWhen = manual`. |
 
@@ -353,6 +357,7 @@ Assign player mute keys under Hotkeys > Audio Keybindings, even if you had them 
 | `Fretless` | `off` | on/off | Remove fret wire. |
 | `Inlays` | `off` | on/off | Remove inlays (stock dots only). |
 | `RemoveFingerprints` | `off` | on/off | Remove fingerprint / hand indicators. |
+| `ShowNoteNames` | `off` | on/off | Show note names instead of the fret numbers under notes. |
 | `FastProfileLoadAndSave` | `on` | on/off | Load and save big profiles in pieces, so the game doesn't freeze or crash on them. |
 | `ToggleLoftWhen` | `manual` | `startup` / `song` / `manual` | When loft toggles. |
 | `ToggleSkylineWhen` | `song` | `startup` / `song` | When skyline is removed. |

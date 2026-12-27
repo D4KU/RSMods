@@ -459,6 +459,9 @@
     <ClCompile Include="Mods\ScoreAttackReturnMod.cpp">
       <PrecompiledHeaderFile>../stdafx.h</PrecompiledHeaderFile>
     </ClCompile>
+    <ClCompile Include="Mods\NoteNamesMod.cpp">
+      <PrecompiledHeaderFile>../stdafx.h</PrecompiledHeaderFile>
+    </ClCompile>
     <ClCompile Include="ObjectUtil.cpp" />
     <ClCompile Include="CC\Effects\ShuffleTonesEffect.cpp">
       <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">../../stdafx.h</PrecompiledHeaderFile>
@@ -736,6 +739,7 @@
     <ClInclude Include="Mods\TuningSortMod.hpp" />
     <ClInclude Include="Mods\ScoreAttackReturnMod.hpp" />
     <ClInclude Include="Mods\OfficialSongs.hpp" />
+    <ClInclude Include="Mods\NoteNamesMod.hpp" />
     <ClInclude Include="Mods\SongDatesOfficial.inc" />
     <ClInclude Include="Framework\GamePhase.hpp" />
     <ClInclude Include="Framework\CommandCollisionDiagnostics.hpp" />
@@ -905,6 +909,7 @@
     <ClInclude Include="EngineString.hpp" />
     <ClInclude Include="GameJson.hpp" />
     <ClInclude Include="TuningLabelPolicy.hpp" />
+    <ClInclude Include="NoteNamePolicy.hpp" />
     <ClInclude Include="NonStopPlayLengthPolicy.hpp" />
     <ClInclude Include="TuningPromptPolicy.hpp" />
     <ClInclude Include="MemUtil.hpp" />

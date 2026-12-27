@@ -1,5 +1,53 @@
 [
   {
+    "key": "ShowNoteNames",
+    "ini": {
+      "section": "Toggle Switches",
+      "name": "ShowNoteNames"
+    },
+    "type": "Bool",
+    "default": "off",
+    "label": "Show Note Names",
+    "hint": "Shows the name of the note (C, F#, ...) instead of the fret number under it, for the song's tuning.",
+    "category": "Toggle Switches",
+    "min": null,
+    "max": null,
+    "scale": null,
+    "choices": [],
+    "choicesSource": null,
+    "visibleWhen": null,
+    "editor": null,
+    "editedBy": null,
+    "mod": "NoteNamesMod",
+    "entry": "ShowNoteNames",
+    "heading": "Highway & Scenery",
+    "entryTitle": "Show Note Names"
+  },
+  {
+    "key": "ShowNoteNamesKey",
+    "ini": {
+      "section": "Keybinds",
+      "name": "ShowNoteNamesKey"
+    },
+    "type": "Key",
+    "default": "VK_F8",
+    "label": "Show Note Names",
+    "hint": "",
+    "category": "Keybinds",
+    "min": null,
+    "max": null,
+    "scale": null,
+    "choices": [],
+    "choicesSource": null,
+    "visibleWhen": null,
+    "editor": null,
+    "editedBy": null,
+    "mod": "NoteNamesMod",
+    "entry": "ShowNoteNames",
+    "heading": null,
+    "entryTitle": null
+  },
+  {
     "key": "TuningSortFollowsFile",
     "ini": {
       "section": "Toggle Switches",
